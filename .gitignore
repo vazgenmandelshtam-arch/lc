@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+debug_out/
+debug_out_ag/
